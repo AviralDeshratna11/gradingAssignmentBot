@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Grading outputs and student data - never commit real submissions or results
+grading_report.txt
+grading_result.json
+class_grades.xlsx
+class_summary.csv
+*_executed.ipynb
+*_grading_output/
+unpacked_submission/
+.grader_unpacked_archives/
+*_unpacked/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
